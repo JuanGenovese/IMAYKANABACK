@@ -23,3 +23,9 @@ class ProductRepository:
         if not product:
             raise ProductNotFoundException()
         return product
+
+    async def create(self, product: Product) -> Product:
+        self.session.add(product)
+        await self.session.commit()
+        await self.session.refresh(product)
+        return product

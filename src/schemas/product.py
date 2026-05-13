@@ -8,6 +8,11 @@ class ProductBase(BaseModel):
     photo_urls: List[str] = Field(default_factory=list, description="Lista de URLs de fotos")
     description_summary: str = Field(..., description="Resumen descriptivo breve")
 
+class ProductCreate(ProductBase):
+    size: str = Field(..., description="Talla de la prenda")
+    color: str = Field(..., description="Color de la prenda")
+    specific_measurements: str = Field(..., description="Medidas en centímetros u otra unidad")
+
 class ProductList(ProductBase):
     id: int
     model_config = ConfigDict(from_attributes=True)
