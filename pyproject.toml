@@ -29,6 +29,4 @@ dev = [
 src = ["."]
 [tool.pyright]
 include = ["src"]
-
-[tool.pyright]
 extraPaths = ["."]
