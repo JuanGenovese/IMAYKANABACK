@@ -61,3 +61,11 @@ alembic merge -m "<mensaje_migracion>" <id_encabezado_1> <id_encabezado_2>
 ```
 
 Con los comandos mencionados anteriormente se pueden realizar las totalidad de las acciones necesarias en la base de datos propiamente dicha.
+
+Por hacer:
+
+- Crear una talba de categorias
+- Revisar bien las columnas de las tablas y las relaciones
+- Crear una tabla usuarios
+- Crear una tabla talles
+- Crear una tabla estados
